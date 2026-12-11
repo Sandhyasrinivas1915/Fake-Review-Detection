@@ -23,3 +23,30 @@ streamlit run app.py       # opens the web app
 
 ## Limitations
 The dataset is small, hotel-only and crowd-sourced (deceptive reviews were written by paid workers), so results will not carry over to real marketplace fake reviews. Predictions do not prove authenticity. No confidence scores are shown because LinearSVC and the pipeline's selected model are not calibrated.
+
+## Research References
+
+### Original Dataset Research Paper
+
+- Title: Finding Deceptive Opinion Spam by Any Stretch of the Imagination
+- Authors: Myle Ott, Yejin Choi, Claire Cardie and Jeffrey T. Hancock
+- Conference: ACL 2011
+- Publisher: Association for Computational Linguistics
+- Paper: https://aclanthology.org/P11-1032/
+- Dataset: http://myleott.com/op-spam.html
+
+### Relevance to This Project
+
+The project uses the Deceptive Opinion Spam Corpus,
+containing 1,600 labelled hotel reviews.
+
+The implementation compares Multinomial Naive Bayes,
+Logistic Regression and Linear SVM using TF-IDF
+feature extraction.
+
+### Research Status
+
+The original implementation uses the ACL research
+dataset. IEEE conference references are to be
+verified separately.
+
