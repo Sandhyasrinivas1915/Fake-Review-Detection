@@ -1,0 +1,4 @@
+model,val_f1,accuracy,precision,recall,f1
+Multinomial NB,0.8947,0.8812,0.8588,0.9125,0.8848
+Logistic Regression,0.8682,0.9031,0.8862,0.925,0.9052
+Linear SVM,0.8726,0.9062,0.8869,0.9312,0.9085
